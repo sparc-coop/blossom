@@ -44,6 +44,11 @@ public class BlossomVector : BlossomVectorBase
         Vector = vector;
     }
 
+    public BlossomVector(IEnumerable<double> vector)
+    {
+        Vector = [.. vector.Select(x => (float)x)];
+    }
+
     public string? Text { get; set; }
     public bool IsEmpty => Vector.Length == 0 || Vector.All(x => x == 0);
 
