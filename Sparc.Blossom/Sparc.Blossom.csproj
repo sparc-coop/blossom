@@ -33,14 +33,14 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Mapster" Version="10.0.14" />
-		<PackageReference Include="Microsoft.AspNetCore.Components.Authorization" Version="11.0.0" />
-		<PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="11.0.0" />
-		<PackageReference Include="System.Linq.Dynamic.Core" Version="1.7.4" />
+		<PackageReference Include="Mapster" Version="10.0.15" />
+		<PackageReference Include="Microsoft.AspNetCore.Components.Authorization" Version="11.0.1" />
+		<PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="11.0.1" />
+		<PackageReference Include="System.Linq.Dynamic.Core" Version="1.8.1" />
 		<ProjectReference Include="..\Sparc.Core\Sparc.Core.csproj" />
-		<PackageReference Include="Microsoft.AspNetCore.Components.QuickGrid" Version="11.0.0" />
+		<PackageReference Include="Microsoft.AspNetCore.Components.QuickGrid" Version="11.0.1" />
 		<PackageReference Include="Refit.HttpClientFactory" Version="17.0.0" />
-		<PackageReference Include="Microsoft.Extensions.Http.Resilience" Version="11.0.0" />
+		<PackageReference Include="Microsoft.Extensions.Http.Resilience" Version="11.1.0" />
 	</ItemGroup>
 
 	<ItemGroup>
@@ -90,7 +90,7 @@
 		<UseBlazorWebAssembly>true</UseBlazorWebAssembly>
 	</PropertyGroup>
 	<ItemGroup Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'browser'">
-		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.0" />
+		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.1" />
 		<Compile Remove="**\*.xaml.cs" />
 		<None Include="**\*.xaml.cs" Exclude="$(DefaultItemExcludes);$(DefaultExcludesInProjectFolder)" />
 		<Compile Remove="**\*.xaml" />
@@ -109,7 +109,7 @@
 	</PropertyGroup>
 	<ItemGroup Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == ''">
 		<!--<FrameworkReference Include="Microsoft.AspNetCore.App" />-->
-		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="11.0.0" />
+		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="11.0.1" />
 		<Compile Remove="**\*.xaml.cs" />
 		<None Include="**\*.xaml.cs" Exclude="$(DefaultItemExcludes);$(DefaultExcludesInProjectFolder)" />
 		<Compile Remove="**\*.xaml" />
