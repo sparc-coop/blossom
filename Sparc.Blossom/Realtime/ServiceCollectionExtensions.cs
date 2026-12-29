@@ -18,4 +18,9 @@ public static class BlossomRealtimeServiceCollectionExtensions
 
         return services;
     }
+
+    public static T Service<T>(this IServiceScope scope) where T : class
+    {
+        return scope.ServiceProvider.GetRequiredService<T>();
+    }
 }
